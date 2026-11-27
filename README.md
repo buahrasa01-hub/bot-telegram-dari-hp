@@ -5,7 +5,7 @@ library `python-telegram-bot`. Dibuat untuk menemani tutorial YouTube
 **"Bikin Bot Telegram Sendiri dari HP — Python, Gratis, Tanpa Laptop"**
 di channel Bu Ah.
 
-Video tutorial: (tautan menyusul — akan diisi setelah video terbit)
+Video tutorial: https://youtu.be/NsSrBAhHwtk
 
 Lanjutan dari tutorial #9, "Coding dari Nol di HP" — Python dasar
 (print, variabel, kondisi, perulangan) sudah dibahas di sana dan tidak
